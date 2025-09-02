@@ -1,0 +1,114 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: purple; /* Main background color */
+    color: white;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    padding: 20px 40px;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: purple;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li {
+    cursor: pointer;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    color: purple;
+}
+
+nav ul li:hover {
+    background-color: #e0c0ff;
+}
+
+nav ul li.active {
+    background-color: purple;
+    color: white;
+}
+
+main section {
+    display: none;
+}
+
+main section.active {
+    display: block;
+}
+
+h2 {
+    color: purple;
+    border-bottom: 2px solid #d6aaff;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 15px;
+    border: 1.5px solid #c7a1ff;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+form button {
+    background-color: purple;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #732d9d;
+}
+
+#form-message {
+    margin-top: 15px;
+    font-weight: bold;
+    color: green;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: white;
+    font-weight: bold;
+}
